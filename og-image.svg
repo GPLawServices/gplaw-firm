@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0F1B2D"/>
+      <stop offset="1" stop-color="#1A2942"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+
+  <!-- accent corner lines -->
+  <line x1="80" y1="80" x2="200" y2="80" stroke="#B08537" stroke-width="2"/>
+  <line x1="80" y1="80" x2="80" y2="200" stroke="#B08537" stroke-width="2"/>
+  <line x1="1000" y1="550" x2="1120" y2="550" stroke="#B08537" stroke-width="2"/>
+  <line x1="1120" y1="430" x2="1120" y2="550" stroke="#B08537" stroke-width="2"/>
+
+  <!-- monogram -->
+  <g transform="translate(80, 240)">
+    <rect width="120" height="120" rx="3" stroke="#B08537" stroke-width="2" fill="none"/>
+    <line x1="0" y1="25" x2="120" y2="25" stroke="#B08537" stroke-width="1.2"/>
+    <line x1="0" y1="95" x2="120" y2="95" stroke="#B08537" stroke-width="1.2"/>
+    <path d="M50 43.5C50 40.5 47 38 42 38C33 38 28 46 28 60C28 74 33 81 42 81C47.5 81 51 78 51 74V66H43" stroke="#F6F2E9" stroke-width="3.5" fill="none" stroke-linecap="square"/>
+    <path d="M62 38V81M62 38H75.5C81 38 85 42.5 85 48C85 53.5 81 58 75.5 58H62" stroke="#F6F2E9" stroke-width="3.5" fill="none" stroke-linecap="square"/>
+  </g>
+
+  <!-- eyebrow -->
+  <text x="240" y="280" font-family="Inter, sans-serif" font-size="22" letter-spacing="6" fill="#B08537" font-weight="500">GENERAL PRACTICE · ATTORNEYS AT LAW</text>
+
+  <!-- title -->
+  <text x="240" y="360" font-family="Fraunces, Georgia, serif" font-size="84" fill="#F6F2E9" font-weight="400" letter-spacing="-2">GPlaw Firm</text>
+
+  <!-- subtitle -->
+  <text x="240" y="420" font-family="Fraunces, Georgia, serif" font-style="italic" font-size="38" fill="#D6B674" font-weight="400">Steady counsel for the moments that matter.</text>
+
+  <text x="240" y="480" font-family="Inter, sans-serif" font-size="22" fill="#9AA1B3" font-weight="400">Criminal · Personal Injury · Business · Real Estate · Family · Civil</text>
+</svg>
